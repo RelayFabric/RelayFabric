@@ -94,7 +94,7 @@ jobs:
         run: |
           pip install cbor2
           python "$FORMAL/trace_run.py" "$RUNNER_TEMP/send_queue"
-      - uses: jaschadub/skill-formal-proofs@9b0ebed963ab17e50da2fd9b0201962ef097f55a # v0.4.0
+      - uses: jaschadub/skill-formal-proofs@5269705b5d426fbf18f0b8b9c43fb02acdcd2f84 # v0.5.11
         with:
           specs: ${{ env.FORMAL }}/SendQueue.tla
           # The fault table of VERIFY.md, one entry per row.
